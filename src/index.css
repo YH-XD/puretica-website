@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Poppins", "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    scroll-behavior: smooth;
+  }
+}
+
+.font-work {
+  font-family: "Work Sans", "Poppins", sans-serif;
+}
+
+.hero-gold-text {
+  background: linear-gradient(180deg, #fff3c4 0%, #f5c96b 48%, #d99b38 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 12px rgba(10, 24, 68, 0.55));
+}
+
+.glory-stage {
+  background:
+    radial-gradient(ellipse 36% 12% at 50% 62%, rgba(214, 184, 124, 0.34) 0%, rgba(214, 184, 124, 0.08) 52%, transparent 80%),
+    conic-gradient(from 152deg at 18% -8%, transparent 0deg, rgba(48, 92, 214, 0.34) 18deg, transparent 38deg),
+    conic-gradient(from 170deg at 82% -8%, transparent 0deg, rgba(48, 92, 214, 0.34) 18deg, transparent 38deg),
+    linear-gradient(180deg, #0a1445 0%, #09123b 58%, #05091e 100%);
+}
